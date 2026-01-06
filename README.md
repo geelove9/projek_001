@@ -1,5 +1,6 @@
 # projek_001
 ini projek pertama saya
-Gea Agathis Alba 
-Gea
-XII MERDEKA 4
+
+Gea Agathis Alba <br>
+Gea <br>
+XII MERDEKA 4 <br>
